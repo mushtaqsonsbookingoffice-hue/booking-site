@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mushtaq Brothers Bus Service</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#0a3cff;
+    margin:0;
+    color:white;
+}
+
+header{
+    background:#001f99;
+    padding:25px;
+    text-align:center;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.section{
+    padding:25px;
+    max-width:900px;
+    margin:auto;
+}
+
+.box{
+    background:white;
+    color:black;
+    padding:20px;
+    border-radius:10px;
+    margin-top:20px;
+}
+
+h2{
+    color:#001f99;
+}
+
+input, select, button{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    font-size:16px;
+}
+
+button{
+    background:#001f99;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#000f66;
+}
+
+.whatsapp{
+    display:block;
+    background:#25D366;
+    color:white;
+    text-align:center;
+    padding:12px;
+    margin-top:15px;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    background:#001f99;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+Mushtaq Brothers Bus Service
+</header>
+
+<div class="section">
+
+    <!-- WELCOME SECTION -->
+    <div class="box">
+        <h2>Picnic & Wedding Transport Service</h2>
+        <p>
+        Mushtaq Brothers Bus Service <b>Picnics, Weddings
+        aur Special Programs</b> ke liye
+        comfortable aur reliable transport service faraham karti hai.
+        </p>
+
+        <p>
+        <b>Available Vehicles:</b><br>
+        ✔ 28 Seater Coaster<br>
+        ✔ 52 Seater Bedford Bus<br>
+        ✔ 64 Seater Hino
+        </p>
+    </div>
+
+    <!-- WHY CHOOSE US -->
+    <div class="box">
+        <h2>Why Choose Us?</h2>
+        <ul>
+            <li>✔ Karachi Based Local Service</li>
+            <li>✔ Picnic & Wedding Specialist</li>
+            <li>✔ Clean & Comfortable Vehicles</li>
+            <li>✔ Experienced Drivers</li>
+            <li>✔ Easy Booking via WhatsApp</li>
+        </ul>
+    </div>
+
+    <!-- NOTICE -->
+    <div class="box">
+        <h2>Important Notice</h2>
+        <p>
+        ⚠ Route, date aur vehicle type ke hisaab se rates change hotay rehte hain.<br>
+        Final rate <b>WhatsApp par confirm</b> kiya jata hai.
+        </p>
+    </div>
+
+    <!-- BOOKING FORM -->
+    <div class="box">
+        <h2>Bus Booking Request</h2>
+
+        <form onsubmit="sendWhatsApp(); return false;">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+            <input type="text" id="from" placeholder="Pickup Area (Karachi)" required>
+            <input type="text" id="to" placeholder="Drop Area (Karachi)" required>
+            <input type="date" id="date" required>
+
+            <select id="seats" required>
+                <option value="">Select Vehicle Type</option>
+                <option>28 Seater Coaster</option>
+                <option>52 Seater Bedford Bus</option>
+                <option>64 Seater Hino</option>
+            </select>
+
+            <button type="submit">Send Booking Request</button>
+        </form>
+
+        <a class="whatsapp"
+        href="https://wa.me/923102381466?text=Assalam%20Alaikum%20mujhe%20picnic%20ya%20wedding%20bus%20booking%20ke%20rates%20chahiye"
+        target="_blank">
+        Contact for Rate on WhatsApp
+        </a>
+    </div>
+
+</div>
+
+<footer>
+📞 Contact Person: <b>Abdullah Sheikh</b><br>
+📱 Booking & Rates (WhatsApp): 0310-2381466 <br>
+📍 Service Area: Karachi Only <br>
+© 2026 Mushtaq Brothers Bus Service
+</footer>
+
+<script>
+function sendWhatsApp(){
+    var name = document.getElementById("name").value;
+    var phone = document.getElementById("phone").value;
+    var from = document.getElementById("from").value;
+    var to = document.getElementById("to").value;
+    var date = document.getElementById("date").value;
+    var seats = document.getElementById("seats").value;
+
+    var msg =
+    "Assalam Alaikum,%0A"
+    + "Picnic / Wedding Booking Request:%0A"
+    + "Name: " + name + "%0A"
+    + "Phone: " + phone + "%0A"
+    + "Pickup Area: " + from + "%0A"
+    + "Drop Area: " + to + "%0A"
+    + "Date: " + date + "%0A"
+    + "Vehicle: " + seats + "%0A"
+    + "Please share final rate.";
+
+    window.open("https://wa.me/923102381466?text=" + msg, "_blank");
+}
+</script>
+
+</body>
+</html>
